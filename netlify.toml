@@ -1,0 +1,7 @@
+# The GitHub file APIs available to this repo cannot store raw binary
+# images (they write the request body as text). Poster images are kept
+# as .jpg.b64 and decoded at deploy time so
+# /images/legends/ernest-shackleton.jpg is a real JPEG on the live site.
+[build]
+  command = "node scripts/decode-images.js"
+  publish = "."
