@@ -148,3 +148,124 @@ footer {
     .hero-content h2 { font-size: 2.2rem; }
     .nav-links { display: none; } /* Add hamburger later in JS */
 }
+
+
+/* Hero cards (Heroes page + homepage teaser) */
+.hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    text-align: left;
+}
+
+.hero-card {
+    background: #1a253f;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.hero-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.hero-card a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.hero-card a:hover h4 {
+    color: var(--red);
+}
+
+.watch-video {
+    color: var(--red);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.watch-video:hover {
+    text-decoration: underline;
+}
+
+/* Article pages (SWM of the Day) */
+.article-hero {
+    height: 50vh;
+    min-height: 320px;
+}
+
+.article {
+    max-width: 800px;
+    margin: 3rem auto 4rem;
+    padding: 0 2rem 2rem;
+    text-align: left;
+}
+
+.article-kicker {
+    color: var(--red);
+    letter-spacing: 2px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.article-poster {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 0.75rem;
+}
+
+.article-caption {
+    font-size: 0.9rem;
+    color: var(--gray);
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.article h2 {
+    margin: 2.25rem 0 0.75rem;
+    font-size: 1.6rem;
+}
+
+.article p {
+    margin-bottom: 1.1rem;
+}
+
+.article ul {
+    margin: 0 0 1.25rem 1.25rem;
+}
+
+.article li {
+    margin-bottom: 0.75rem;
+}
+
+.article a {
+    color: #ffd4d8;
+}
+
+.article a:hover {
+    color: white;
+}
+
+.article .lede {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.sources {
+    font-size: 0.95rem;
+}
+
+.sources a {
+    word-break: break-word;
+}
+
+footer a {
+    color: var(--gray);
+}
